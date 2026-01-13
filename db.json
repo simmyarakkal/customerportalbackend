@@ -1,0 +1,28 @@
+{
+  "all-custData": [
+    {
+      "name": "Simmy Joy",
+      "id": "b5e0",
+      "address": "Thrissur-680618",
+      "email": "simmyarakkal@gmail.com",
+      "phone": "9446978688",
+      "job": "Project Leader",
+      "designation": "Project Leader",
+      "company": "CCIL",
+      "income": "1000000",
+      "cmpaddress": "EastFort , Thrissur-680002"
+    },
+    {
+      "id": "d296",
+      "name": "testdfsdfvvvv",
+      "address": "werwrwr",
+      "email": "erwrwe",
+      "phone": "wrewrw",
+      "job": "erewrwr",
+      "designation": "rewrwr",
+      "company": "ewrwrw",
+      "income": "errwrw",
+      "cmpaddress": "eewrwer"
+    }
+  ]
+}
